@@ -1,7 +1,7 @@
 # Wedekawebsite2
 <html>
 <head> 
-<title>Wedeka Ter Apel</title>
+<title> Wedeka Ter Apel </title>
 </head>
 
 
